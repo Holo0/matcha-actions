@@ -32,7 +32,7 @@
   "https://kettl.co/products/hinata-matcha#022974804057": {
     "product": "Hinata Matcha",
     "variant": "40g",
-    "in_stock": true,
+    "in_stock": false,
     "price": null,
     "price_eur": null,
     "price_usd": "$38.00",
@@ -332,7 +332,7 @@
   "https://kettl.co/products/asanoka-organic-matcha#022979771224": {
     "product": "Asanoka Organic Matcha",
     "variant": "100g",
-    "in_stock": true,
+    "in_stock": false,
     "price": null,
     "price_eur": null,
     "price_usd": "$75.00",
