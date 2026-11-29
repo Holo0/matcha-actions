@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T05:28:11+00:00",
+  "checked_at": "2026-11-29T05:38:17+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -64,23 +64,6 @@
           "price_usd": "$81.00",
           "sku": "RM-MATCHA-MIYABI-100",
           "variation_id": "67893421670714",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Houjicha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-100g",
-      "variants": [
-        {
-          "label": "100g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$36.00",
-          "sku": "RM-MATCHA-HOUJICHA-100",
-          "variation_id": "51444453998906",
           "limit": null
         }
       ],
@@ -319,6 +302,23 @@
           "price_usd": "$81.00",
           "sku": "RM-MATCHA-OKUMIDORI-100",
           "variation_id": "67640953471290",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Houjicha",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-100g",
+      "variants": [
+        {
+          "label": "100g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$36.00",
+          "sku": "RM-MATCHA-HOUJICHA-100",
+          "variation_id": "51444453998906",
           "limit": null
         }
       ],
