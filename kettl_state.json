@@ -322,7 +322,7 @@
   "https://kettl.co/products/satsuma-organic-tsuyuhikari-matcha#022973302387": {
     "product": "Satsuma Organic Tsuyuhikari Matcha",
     "variant": "20g",
-    "in_stock": true,
+    "in_stock": false,
     "price": null,
     "price_eur": null,
     "price_usd": "$38.00",
