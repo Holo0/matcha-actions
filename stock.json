@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T17:06:00+00:00",
+  "checked_at": "2026-11-30T18:06:13+00:00",
   "products": [
     {
       "name": "Wako",
@@ -168,7 +168,7 @@
       "variants": [
         {
           "label": "40g can",
-          "in_stock": true,
+          "in_stock": false,
           "price_jpy": "¥2,120",
           "price_eur": "€12.14",
           "price_usd": null,
