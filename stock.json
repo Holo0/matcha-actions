@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T06:06:00+00:00",
+  "checked_at": "2026-11-30T07:06:13+00:00",
   "products": [
     {
       "name": "Wako",
@@ -17,13 +17,13 @@
         },
         {
           "label": "40g can",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": "¥4,520",
           "price_eur": "€25.89",
           "price_usd": null,
           "sku": "1161040C1",
           "variation_id": "16929",
-          "limit": null
+          "limit": "Limit one per person"
         },
         {
           "label": "100g can",
@@ -94,13 +94,13 @@
         },
         {
           "label": "100g bag",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": "¥8,340",
           "price_eur": "€47.77",
           "price_usd": null,
           "sku": "1171100C6",
           "variation_id": "16936",
-          "limit": null
+          "limit": "Limit one per person"
         },
         {
           "label": "200g can",
@@ -121,7 +121,7 @@
       "variants": [
         {
           "label": "40g can",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": "¥2,520",
           "price_eur": "€14.43",
           "price_usd": null,
@@ -168,7 +168,7 @@
       "variants": [
         {
           "label": "40g can",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": "¥2,120",
           "price_eur": "€12.14",
           "price_usd": null,
@@ -188,7 +188,7 @@
         },
         {
           "label": "100g bag",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": "¥4,340",
           "price_eur": "€24.86",
           "price_usd": null,
