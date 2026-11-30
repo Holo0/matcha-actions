@@ -1,6 +1,40 @@
 {
-  "checked_at": "2026-11-30T14:58:10+00:00",
+  "checked_at": "2026-11-30T15:08:10+00:00",
   "products": [
+    {
+      "name": "Matsu-no-kotobuki Special New Year's Matcha",
+      "url": "https://global.ippodo-tea.co.jp/products/matcha5019231",
+      "variants": [
+        {
+          "label": "20g Box",
+          "in_stock": true,
+          "price_jpy": "¥4,000",
+          "price_eur": null,
+          "price_usd": null,
+          "sku": "5019231",
+          "variation_id": "68114101305495",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Shokei Special New Year's Matcha",
+      "url": "https://global.ippodo-tea.co.jp/products/matcha5019131",
+      "variants": [
+        {
+          "label": "20g Box",
+          "in_stock": true,
+          "price_jpy": "¥2,500",
+          "price_eur": null,
+          "price_usd": null,
+          "sku": "5019131",
+          "variation_id": "46144285769879",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
     {
       "name": "Kanza",
       "url": "https://global.ippodo-tea.co.jp/products/matcha5038731",
