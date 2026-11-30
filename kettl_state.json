@@ -102,7 +102,7 @@
   "https://kettl.co/products/seisho-matcha#022976278962": {
     "product": "Seisho Matcha",
     "variant": "20g",
-    "in_stock": true,
+    "in_stock": false,
     "price": null,
     "price_eur": null,
     "price_usd": "$32.00",
