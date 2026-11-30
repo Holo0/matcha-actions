@@ -19,16 +19,6 @@
     "limit": null,
     "url": "https://rockysmatcha.com/products/rockys-matcha-daily-ceremonial-blend-single-serve-packets"
   },
-  "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-matcha-100g#rm-matcha-horii-ceremonial-100": {
-    "product": "Horii Shichimeien Ceremonial Blend Matcha",
-    "variant": "100g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$81.00",
-    "limit": null,
-    "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-matcha-100g"
-  },
   "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g#rm-matcha-miyabi-100": {
     "product": "Miyabi Ceremonial Blend",
     "variant": "100g",
@@ -228,6 +218,16 @@
     "price_usd": "$126.00",
     "limit": null,
     "url": "https://rockysmatcha.com/products/rockys-matcha-tsujiki-ceremonial-blend-matcha-100g"
+  },
+  "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-matcha-100g#rm-matcha-horii-ceremonial-100": {
+    "product": "Horii Shichimeien Ceremonial Blend Matcha",
+    "variant": "100g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$81.00",
+    "limit": null,
+    "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-matcha-100g"
   },
   "https://rockysmatcha.com/products/rockys-matcha-for-community-goods-ceremonial-blend-20g#rm-matcha-community-goods-20": {
     "product": "for Community Goods Ceremonial Blend",
