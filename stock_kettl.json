@@ -1,6 +1,67 @@
 {
-  "checked_at": "2026-11-30T22:58:10+00:00",
+  "checked_at": "2026-11-30T23:08:10+00:00",
   "products": [
+    {
+      "name": "Shinme Matcha",
+      "url": "https://kettl.co/products/shinme-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$38.00",
+          "sku": "183954969736",
+          "variation_id": "31892086358076",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Tsubaki Matcha",
+      "url": "https://kettl.co/products/tsubaki-matcha-2",
+      "variants": [
+        {
+          "label": "40g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$45.00",
+          "sku": "022974266268",
+          "variation_id": "47768617484538",
+          "limit": null
+        },
+        {
+          "label": "1kg",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$450.00",
+          "sku": "010447719380",
+          "variation_id": "50563664347386",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Asanoka Organic Matcha",
+      "url": "https://kettl.co/products/asanoka-organic-matcha",
+      "variants": [
+        {
+          "label": "100g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$75.00",
+          "sku": "022979771224",
+          "variation_id": "50580867940602",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
     {
       "name": "Suiteki Matcha",
       "url": "https://kettl.co/products/suiteki-matcha-100g",
@@ -60,23 +121,6 @@
           "price_usd": "$415.00",
           "sku": "010446212837",
           "variation_id": "47874772402426",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Shizuka Matcha",
-      "url": "https://kettl.co/products/shizuka-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$30.00",
-          "sku": "195738245011",
-          "variation_id": "47824030171386",
           "limit": null
         }
       ],
@@ -531,23 +575,6 @@
       "note": ""
     },
     {
-      "name": "Shinme Matcha",
-      "url": "https://kettl.co/products/shinme-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": true,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$38.00",
-          "sku": "183954969736",
-          "variation_id": "31892086358076",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Hanaka Matcha",
       "url": "https://kettl.co/products/hanaka-matcha",
       "variants": [
@@ -593,33 +620,6 @@
           "price_usd": "$425.00",
           "sku": "010447290520",
           "variation_id": "46877784211706",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Tsubaki Matcha",
-      "url": "https://kettl.co/products/tsubaki-matcha-2",
-      "variants": [
-        {
-          "label": "40g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$45.00",
-          "sku": "022974266268",
-          "variation_id": "47768617484538",
-          "limit": null
-        },
-        {
-          "label": "1kg",
-          "in_stock": true,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$450.00",
-          "sku": "010447719380",
-          "variation_id": "50563664347386",
           "limit": null
         }
       ],
@@ -952,23 +952,6 @@
       "note": ""
     },
     {
-      "name": "Asanoka Organic Matcha",
-      "url": "https://kettl.co/products/asanoka-organic-matcha",
-      "variants": [
-        {
-          "label": "100g",
-          "in_stock": true,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$75.00",
-          "sku": "022979771224",
-          "variation_id": "50580867940602",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Seion Matcha",
       "url": "https://kettl.co/products/seion-matcha",
       "variants": [
@@ -980,6 +963,23 @@
           "price_usd": "$55.00",
           "sku": "022973621372",
           "variation_id": "47992396120314",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Shizuka Matcha",
+      "url": "https://kettl.co/products/shizuka-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$30.00",
+          "sku": "195738245011",
+          "variation_id": "47824030171386",
           "limit": null
         }
       ],
