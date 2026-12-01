@@ -22,7 +22,7 @@
   "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g#rm-matcha-miyabi-100": {
     "product": "Miyabi Ceremonial Blend",
     "variant": "100g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$108.00",
@@ -222,7 +222,7 @@
   "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-matcha-100g#rm-matcha-horii-ceremonial-100": {
     "product": "Horii Shichimeien Ceremonial Blend Matcha",
     "variant": "100g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$108.00",
