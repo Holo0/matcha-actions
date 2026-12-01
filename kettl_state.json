@@ -69,56 +69,6 @@
     "limit": null,
     "url": "https://kettl.co/products/suiteki-matcha-100g"
   },
-  "https://kettl.co/products/hinata-matcha#022974804057": {
-    "product": "Hinata Matcha",
-    "variant": "40g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$38.00",
-    "limit": null,
-    "url": "https://kettl.co/products/hinata-matcha"
-  },
-  "https://kettl.co/products/hinata-matcha#010446212837": {
-    "product": "Hinata Matcha",
-    "variant": "1kg",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$415.00",
-    "limit": null,
-    "url": "https://kettl.co/products/hinata-matcha"
-  },
-  "https://kettl.co/products/shibushi-organic-tokujou-matcha#022977185337": {
-    "product": "Shibushi Organic Tokujou Matcha",
-    "variant": "20g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$38.00",
-    "limit": null,
-    "url": "https://kettl.co/products/shibushi-organic-tokujou-matcha"
-  },
-  "https://kettl.co/products/shirakawa-asahi-matcha#011065034282": {
-    "product": "Shirakawa Asahi Matcha",
-    "variant": "20g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$65.00",
-    "limit": null,
-    "url": "https://kettl.co/products/shirakawa-asahi-matcha"
-  },
-  "https://kettl.co/products/fuujun-matcha#022971075603": {
-    "product": "Fuujun Matcha",
-    "variant": "20g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$105.00",
-    "limit": null,
-    "url": "https://kettl.co/products/fuujun-matcha"
-  },
   "https://kettl.co/products/kiyona-matcha#010444478259": {
     "product": "Kiyona Matcha",
     "variant": "40g",
@@ -618,5 +568,55 @@
     "price_usd": "$30.00",
     "limit": null,
     "url": "https://kettl.co/products/shizuka-matcha"
+  },
+  "https://kettl.co/products/hinata-matcha#022974804057": {
+    "product": "Hinata Matcha",
+    "variant": "40g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$38.00",
+    "limit": null,
+    "url": "https://kettl.co/products/hinata-matcha"
+  },
+  "https://kettl.co/products/hinata-matcha#010446212837": {
+    "product": "Hinata Matcha",
+    "variant": "1kg",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$415.00",
+    "limit": null,
+    "url": "https://kettl.co/products/hinata-matcha"
+  },
+  "https://kettl.co/products/shibushi-organic-tokujou-matcha#022977185337": {
+    "product": "Shibushi Organic Tokujou Matcha",
+    "variant": "20g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$38.00",
+    "limit": null,
+    "url": "https://kettl.co/products/shibushi-organic-tokujou-matcha"
+  },
+  "https://kettl.co/products/shirakawa-asahi-matcha#011065034282": {
+    "product": "Shirakawa Asahi Matcha",
+    "variant": "20g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$65.00",
+    "limit": null,
+    "url": "https://kettl.co/products/shirakawa-asahi-matcha"
+  },
+  "https://kettl.co/products/fuujun-matcha#022971075603": {
+    "product": "Fuujun Matcha",
+    "variant": "20g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$105.00",
+    "limit": null,
+    "url": "https://kettl.co/products/fuujun-matcha"
   }
 }
