@@ -19,16 +19,6 @@
     "limit": null,
     "url": "https://rockysmatcha.com/products/rockys-matcha-daily-ceremonial-blend-single-serve-packets"
   },
-  "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g#rm-matcha-miyabi-100": {
-    "product": "Miyabi Ceremonial Blend",
-    "variant": "100g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$108.00",
-    "limit": null,
-    "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g"
-  },
   "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g#rm-matcha-horii-ceremonial-20": {
     "product": "Horii Shichimeien Ceremonial Blend",
     "variant": "20g",
@@ -138,6 +128,16 @@
     "price_usd": "$28.00",
     "limit": null,
     "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-20g"
+  },
+  "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g#rm-matcha-miyabi-100": {
+    "product": "Miyabi Ceremonial Blend",
+    "variant": "100g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$108.00",
+    "limit": null,
+    "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g"
   },
   "https://rockysmatcha.com/products/rockys-matcha-single-cultivar-saemidori-20g#rm-matcha-saemidori-20": {
     "product": "Single Cultivar Saemidori",

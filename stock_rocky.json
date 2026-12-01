@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T15:28:12+00:00",
+  "checked_at": "2026-12-01T15:38:11+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -30,23 +30,6 @@
           "price_usd": "$32.00",
           "sku": "RM-MATCHA-STICK-DAILY-CEREMONIAL-30",
           "variation_id": "53499309130042",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Miyabi Ceremonial Blend",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g",
-      "variants": [
-        {
-          "label": "100g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$108.00",
-          "sku": "RM-MATCHA-MIYABI-100",
-          "variation_id": "67893421670714",
           "limit": null
         }
       ],
@@ -234,6 +217,23 @@
           "price_usd": "$28.00",
           "sku": "RM-MATCHA-MIYABI-20",
           "variation_id": "67715200942394",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Miyabi Ceremonial Blend",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g",
+      "variants": [
+        {
+          "label": "100g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$108.00",
+          "sku": "RM-MATCHA-MIYABI-100",
+          "variation_id": "67893421670714",
           "limit": null
         }
       ],
