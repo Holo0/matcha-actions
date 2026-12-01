@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T03:58:19+00:00",
+  "checked_at": "2026-12-01T04:08:10+00:00",
   "products": [
     {
       "name": "Shinme Matcha",
@@ -132,7 +132,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": true,
+          "in_stock": false,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$38.00",
