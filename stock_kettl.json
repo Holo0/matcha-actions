@@ -1,6 +1,67 @@
 {
-  "checked_at": "2026-12-02T23:08:24+00:00",
+  "checked_at": "2026-12-02T23:18:14+00:00",
   "products": [
+    {
+      "name": "Hukuju Matcha",
+      "url": "https://kettl.co/products/hukuju-matcha",
+      "variants": [
+        {
+          "label": "100g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$65.00",
+          "sku": "030203170262",
+          "variation_id": "47783373734138",
+          "limit": null
+        },
+        {
+          "label": "1kg",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$600.00",
+          "sku": "029904092034",
+          "variation_id": "32269339852860",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Satsuma Matcha",
+      "url": "https://kettl.co/products/satsuma-matcha",
+      "variants": [
+        {
+          "label": "1kg",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$425.00",
+          "sku": "010447290520",
+          "variation_id": "46877784211706",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Hibiki Matcha",
+      "url": "https://kettl.co/products/hibiki-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$52.00",
+          "sku": "183954406163",
+          "variation_id": "44827327856890",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
     {
       "name": "Shinme Matcha",
       "url": "https://kettl.co/products/shinme-matcha",
@@ -198,23 +259,6 @@
       "note": ""
     },
     {
-      "name": "Shiromatsu Matcha",
-      "url": "https://kettl.co/products/shiromatsu-matcha",
-      "variants": [
-        {
-          "label": "40g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$45.00",
-          "sku": "022973719192",
-          "variation_id": "47823948480762",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Kouya Matcha",
       "url": "https://kettl.co/products/kouya-matcha",
       "variants": [
@@ -226,23 +270,6 @@
           "price_usd": "$45.00",
           "sku": "022977059782",
           "variation_id": "47875068985594",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Wakakusa Matcha",
-      "url": "https://kettl.co/products/wakakusa-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$42.00",
-          "sku": "022975481950",
-          "variation_id": "48079127216378",
           "limit": null
         }
       ],
@@ -531,23 +558,6 @@
       "note": ""
     },
     {
-      "name": "Satsuma Matcha",
-      "url": "https://kettl.co/products/satsuma-matcha",
-      "variants": [
-        {
-          "label": "1kg",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$425.00",
-          "sku": "010447290520",
-          "variation_id": "46877784211706",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Fuyou Matcha",
       "url": "https://kettl.co/products/fuyou-matcha",
       "variants": [
@@ -633,33 +643,6 @@
       "note": ""
     },
     {
-      "name": "Hukuju Matcha",
-      "url": "https://kettl.co/products/hukuju-matcha",
-      "variants": [
-        {
-          "label": "100g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$65.00",
-          "sku": "030203170262",
-          "variation_id": "47783373734138",
-          "limit": null
-        },
-        {
-          "label": "1kg",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$600.00",
-          "sku": "029904092034",
-          "variation_id": "32269339852860",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Kogetsu Matcha",
       "url": "https://kettl.co/products/kogetsu-matcha",
       "variants": [
@@ -671,23 +654,6 @@
           "price_usd": "$29.00",
           "sku": "022975015582",
           "variation_id": "47807810830586",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Hibiki Matcha",
-      "url": "https://kettl.co/products/hibiki-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$52.00",
-          "sku": "183954406163",
-          "variation_id": "44827327856890",
           "limit": null
         }
       ],
@@ -980,6 +946,40 @@
           "price_usd": "$105.00",
           "sku": "022971075603",
           "variation_id": "46505915678970",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Shiromatsu Matcha",
+      "url": "https://kettl.co/products/shiromatsu-matcha",
+      "variants": [
+        {
+          "label": "40g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$45.00",
+          "sku": "022973719192",
+          "variation_id": "47823948480762",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Wakakusa Matcha",
+      "url": "https://kettl.co/products/wakakusa-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$42.00",
+          "sku": "022975481950",
+          "variation_id": "48079127216378",
           "limit": null
         }
       ],
