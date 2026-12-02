@@ -162,7 +162,7 @@
   "https://kettl.co/products/wakakusa-matcha#022975481950": {
     "product": "Wakakusa Matcha",
     "variant": "20g",
-    "in_stock": true,
+    "in_stock": false,
     "price": null,
     "price_eur": null,
     "price_usd": "$42.00",
