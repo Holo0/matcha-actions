@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T05:28:10+00:00",
+  "checked_at": "2026-12-03T05:38:13+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -194,7 +194,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$20.00",
@@ -313,7 +313,7 @@
       "variants": [
         {
           "label": "Unique",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$58.00",

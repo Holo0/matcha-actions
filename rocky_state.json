@@ -112,7 +112,7 @@
   "https://rockysmatcha.com/products/rockys-matcha-osada-ceremonial-blend-matcha-20g#rm-matcha-osada-ceremonial-20g": {
     "product": "Osada Ceremonial Blend Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$20.00",
@@ -182,7 +182,7 @@
   "https://rockysmatcha.com/products/rockys-matcha-discovery-bundle#rm-matcha-bundle-discovery": {
     "product": "Discovery Bundle",
     "variant": "Unique",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$58.00",
