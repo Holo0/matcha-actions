@@ -1,4 +1,14 @@
 {
+  "https://kettl.co/products/kiwami-matcha#183954372093": {
+    "product": "Kiwami Matcha",
+    "variant": "20g",
+    "in_stock": true,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$80.00",
+    "limit": null,
+    "url": "https://kettl.co/products/kiwami-matcha"
+  },
   "https://kettl.co/products/hukuju-matcha#030203170262": {
     "product": "Hukuju Matcha",
     "variant": "100g",
@@ -288,16 +298,6 @@
     "price_usd": "$40.00",
     "limit": null,
     "url": "https://kettl.co/products/shirakawa-midori-matcha"
-  },
-  "https://kettl.co/products/kiwami-matcha#183954372093": {
-    "product": "Kiwami Matcha",
-    "variant": "20g",
-    "in_stock": true,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$80.00",
-    "limit": null,
-    "url": "https://kettl.co/products/kiwami-matcha"
   },
   "https://kettl.co/products/ryogochi-okumidori-matcha#022974931739": {
     "product": "Ryogochi Okumidori Matcha",
