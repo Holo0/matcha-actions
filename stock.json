@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T18:06:18+00:00",
+  "checked_at": "2026-12-03T19:06:01+00:00",
   "products": [
     {
       "name": "Wako",
@@ -188,7 +188,7 @@
         },
         {
           "label": "100g bag",
-          "in_stock": true,
+          "in_stock": false,
           "price_jpy": "¥4,340",
           "price_eur": "€24.90",
           "price_usd": null,
