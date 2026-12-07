@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T04:06:11+00:00",
+  "checked_at": "2026-12-07T05:05:58+00:00",
   "products": [
     {
       "name": "Yugen",
@@ -84,13 +84,13 @@
         },
         {
           "label": "100g bag",
-          "in_stock": true,
+          "in_stock": false,
           "price_jpy": "¥5,340",
           "price_eur": "€30.71",
           "price_usd": null,
           "sku": "1F43100C6",
           "variation_id": "16945",
-          "limit": "Limit one per person"
+          "limit": null
         },
         {
           "label": "200g can",
