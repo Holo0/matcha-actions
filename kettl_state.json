@@ -102,7 +102,7 @@
   "https://kettl.co/products/suiteki-matcha-100g#022971131682": {
     "product": "Suiteki Matcha",
     "variant": "100g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$80.00",
@@ -352,7 +352,7 @@
   "https://kettl.co/products/uji-hikari-matcha#183957081978": {
     "product": "Gokasho Organic Uji Hikari Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$90.00",
@@ -392,7 +392,7 @@
   "https://kettl.co/products/saemidori-matcha-saemidorimo-cha#031033732415": {
     "product": "Gokasho Organic Saemidori Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$85.00",
@@ -402,7 +402,7 @@
   "https://kettl.co/products/organic-samidori-matcha-20g-有機さみどり#022978294922": {
     "product": "Gokasho Organic Samidori Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$70.00",
@@ -452,7 +452,7 @@
   "https://kettl.co/products/uji-homare-matcha#022975933954": {
     "product": "Uji Homare Matcha",
     "variant": "100g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$85.00",
@@ -472,7 +472,7 @@
   "https://kettl.co/products/okuju-matcha#022975943748": {
     "product": "Okuju Matcha",
     "variant": "30g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$45.00",

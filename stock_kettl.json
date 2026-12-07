@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T22:38:10+00:00",
+  "checked_at": "2026-12-07T22:48:08+00:00",
   "products": [
     {
       "name": "Kiwami Matcha",
@@ -156,7 +156,7 @@
         },
         {
           "label": "100g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$80.00",
@@ -546,7 +546,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$90.00",
@@ -614,7 +614,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$85.00",
@@ -631,7 +631,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$70.00",
@@ -716,7 +716,7 @@
       "variants": [
         {
           "label": "100g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$85.00",
@@ -743,7 +743,7 @@
       "variants": [
         {
           "label": "30g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$45.00",
