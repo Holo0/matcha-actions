@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T01:58:10+00:00",
+  "checked_at": "2026-12-07T02:28:12+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -64,23 +64,6 @@
           "price_usd": "$20.00",
           "sku": "RM-MATCHA-OSADA-CEREMONIAL-20G",
           "variation_id": "52103797604666",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Horii Shichimeien Ceremonial Blend",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$28.00",
-          "sku": "RM-MATCHA-HORII-CEREMONIAL-20",
-          "variation_id": "52078620999994",
           "limit": null
         }
       ],
@@ -217,6 +200,23 @@
           "price_usd": "$28.00",
           "sku": "RM-MATCHA-UJIPREMIUM-20",
           "variation_id": "67640947900730",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Horii Shichimeien Ceremonial Blend",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$28.00",
+          "sku": "RM-MATCHA-HORII-CEREMONIAL-20",
+          "variation_id": "52078620999994",
           "limit": null
         }
       ],

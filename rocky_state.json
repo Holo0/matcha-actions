@@ -39,16 +39,6 @@
     "limit": null,
     "url": "https://rockysmatcha.com/products/rockys-matcha-osada-ceremonial-blend-matcha-20g"
   },
-  "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g#rm-matcha-horii-ceremonial-20": {
-    "product": "Horii Shichimeien Ceremonial Blend",
-    "variant": "20g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$28.00",
-    "limit": null,
-    "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g"
-  },
   "https://rockysmatcha.com/products/rockys-matcha-single-cultivar-tenryu-okumidori-20g#rm-matcha-organic-tenryu-20": {
     "product": "Single Cultivar Tenryu Okumidori",
     "variant": "20g",
@@ -128,6 +118,16 @@
     "price_usd": "$28.00",
     "limit": null,
     "url": "https://rockysmatcha.com/products/rockys-matcha-uji-premium-blend-matcha-20g"
+  },
+  "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g#rm-matcha-horii-ceremonial-20": {
+    "product": "Horii Shichimeien Ceremonial Blend",
+    "variant": "20g",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$28.00",
+    "limit": null,
+    "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g"
   },
   "https://rockysmatcha.com/products/rockys-matcha-uji-premium-blend-matcha-100g#rm-matcha-ujipremium-100": {
     "product": "Uji Premium Blend Matcha",
