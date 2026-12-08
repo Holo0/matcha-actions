@@ -1,50 +1,6 @@
 {
-  "checked_at": "2026-12-08T18:48:09+00:00",
+  "checked_at": "2026-12-08T18:58:10+00:00",
   "products": [
-    {
-      "name": "Kiwami Matcha",
-      "url": "https://kettl.co/products/kiwami-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$80.00",
-          "sku": "183954372093",
-          "variation_id": "44827350696186",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Hukuju Matcha",
-      "url": "https://kettl.co/products/hukuju-matcha",
-      "variants": [
-        {
-          "label": "100g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$65.00",
-          "sku": "030203170262",
-          "variation_id": "47783373734138",
-          "limit": null
-        },
-        {
-          "label": "1kg",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$600.00",
-          "sku": "029904092034",
-          "variation_id": "32269339852860",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
     {
       "name": "Satsuma Matcha",
       "url": "https://kettl.co/products/satsuma-matcha",
@@ -980,6 +936,50 @@
           "price_usd": "$42.00",
           "sku": "022975481950",
           "variation_id": "48079127216378",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Kiwami Matcha",
+      "url": "https://kettl.co/products/kiwami-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$80.00",
+          "sku": "183954372093",
+          "variation_id": "44827350696186",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Hukuju Matcha",
+      "url": "https://kettl.co/products/hukuju-matcha",
+      "variants": [
+        {
+          "label": "100g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$65.00",
+          "sku": "030203170262",
+          "variation_id": "47783373734138",
+          "limit": null
+        },
+        {
+          "label": "1kg",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$600.00",
+          "sku": "029904092034",
+          "variation_id": "32269339852860",
           "limit": null
         }
       ],
