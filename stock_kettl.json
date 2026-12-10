@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T14:38:18+00:00",
+  "checked_at": "2026-12-10T14:48:11+00:00",
   "products": [
     {
       "name": "Satsuma Matcha",
@@ -672,7 +672,7 @@
       "variants": [
         {
           "label": "100g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$85.00",
