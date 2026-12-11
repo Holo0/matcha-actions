@@ -119,6 +119,16 @@
     "limit": null,
     "url": "https://kettl.co/products/satsuma-matcha"
   },
+  "https://kettl.co/products/kasumi-matcha#022978164713": {
+    "product": "Kasumi Matcha",
+    "variant": "20g",
+    "in_stock": true,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$55.00",
+    "limit": null,
+    "url": "https://kettl.co/products/kasumi-matcha"
+  },
   "https://kettl.co/products/tsubaki-matcha-2#022974266268": {
     "product": "Tsubaki Matcha",
     "variant": "40g",
@@ -468,16 +478,6 @@
     "price_usd": "$32.00",
     "limit": null,
     "url": "https://kettl.co/products/seisho-matcha"
-  },
-  "https://kettl.co/products/kasumi-matcha#022978164713": {
-    "product": "Kasumi Matcha",
-    "variant": "20g",
-    "in_stock": true,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$55.00",
-    "limit": null,
-    "url": "https://kettl.co/products/kasumi-matcha"
   },
   "https://kettl.co/products/tsurukage-matcha#010447109938": {
     "product": "Tsurukage Matcha",
