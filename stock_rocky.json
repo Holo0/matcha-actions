@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T15:48:11+00:00",
+  "checked_at": "2026-12-11T15:58:11+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -132,23 +132,6 @@
           "price_usd": "$20.00",
           "sku": "RM-MATCHA-SAEMIDORI-20",
           "variation_id": "67715260088634",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Single Cultivar Horii Shichimeien Narino Matcha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-single-cultivar-narino-matcha-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$88.00",
-          "sku": "RM-MATCHA-NARINO-20G",
-          "variation_id": "50469817450810",
           "limit": null
         }
       ],
@@ -387,6 +370,23 @@
           "price_usd": "$168.00",
           "sku": "RM-MATCHA-TSUJIKI-BLEND-100",
           "variation_id": "52079462547770",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Single Cultivar Horii Shichimeien Narino Matcha",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-single-cultivar-narino-matcha-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$88.00",
+          "sku": "RM-MATCHA-NARINO-20G",
+          "variation_id": "50469817450810",
           "limit": null
         }
       ],
