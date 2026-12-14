@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T16:08:11+00:00",
+  "checked_at": "2026-12-14T16:18:11+00:00",
   "products": [
     {
       "name": "Uji Homare Matcha",
@@ -268,7 +268,7 @@
       "variants": [
         {
           "label": "40g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$45.00",
@@ -733,7 +733,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$38.00",
@@ -913,7 +913,7 @@
       "variants": [
         {
           "label": "40g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$45.00",
