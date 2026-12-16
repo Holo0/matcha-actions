@@ -82,7 +82,7 @@
   "https://global.tokichi.jp/products/mc6#mc6": {
     "product": "Matcha Sho-no-Mukashi",
     "variant": "30g Can",
-    "in_stock": true,
+    "in_stock": false,
     "price": "¥3,658",
     "price_eur": null,
     "price_usd": null,

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T00:48:12+00:00",
+  "checked_at": "2026-12-16T00:58:22+00:00",
   "products": [
     {
       "name": "Matcha Starter",
@@ -143,7 +143,7 @@
       "variants": [
         {
           "label": "30g Can",
-          "in_stock": true,
+          "in_stock": false,
           "price_jpy": "¥3,658",
           "price_eur": null,
           "price_usd": null,
