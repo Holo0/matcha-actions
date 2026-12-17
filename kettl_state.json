@@ -292,7 +292,7 @@
   "https://kettl.co/products/ryokuan-matcha#022976814030": {
     "product": "Ryokuan Matcha",
     "variant": "100g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$65.00",
@@ -472,7 +472,7 @@
   "https://kettl.co/products/satsuma-organic-tsuyuhikari-matcha#022973302387": {
     "product": "Satsuma Organic Tsuyuhikari Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$38.00",
