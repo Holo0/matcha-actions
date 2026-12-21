@@ -532,7 +532,7 @@
   "https://kettl.co/products/shirakawa-asahi-matcha#011065034282": {
     "product": "Shirakawa Asahi Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$65.00",
