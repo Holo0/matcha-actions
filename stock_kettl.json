@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T21:58:14+00:00",
+  "checked_at": "2026-12-21T22:08:14+00:00",
   "products": [
     {
       "name": "Uji Homare Matcha",
@@ -206,6 +206,23 @@
           "price_usd": "$650.00",
           "sku": "010441364012",
           "variation_id": "47849638166778",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Wakakusa Matcha",
+      "url": "https://kettl.co/products/wakakusa-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$42.00",
+          "sku": "022975481950",
+          "variation_id": "48079127216378",
           "limit": null
         }
       ],
@@ -794,7 +811,7 @@
       "variants": [
         {
           "label": "20g",
-          "in_stock": false,
+          "in_stock": true,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$38.00",
@@ -912,23 +929,6 @@
           "price_usd": "$105.00",
           "sku": "022971075603",
           "variation_id": "46505915678970",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Wakakusa Matcha",
-      "url": "https://kettl.co/products/wakakusa-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$42.00",
-          "sku": "022975481950",
-          "variation_id": "48079127216378",
           "limit": null
         }
       ],

@@ -139,6 +139,16 @@
     "limit": null,
     "url": "https://kettl.co/products/suiteki-matcha-100g"
   },
+  "https://kettl.co/products/wakakusa-matcha#022975481950": {
+    "product": "Wakakusa Matcha",
+    "variant": "20g",
+    "in_stock": true,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$42.00",
+    "limit": null,
+    "url": "https://kettl.co/products/wakakusa-matcha"
+  },
   "https://kettl.co/products/tsuchiyama-matcha#022978866303": {
     "product": "Tsuchiyama Matcha",
     "variant": "20g",
@@ -502,7 +512,7 @@
   "https://kettl.co/products/shuichiro-sakamoto-organic-saemidori-matcha#022972318792": {
     "product": "Shuichiro Sakamoto Organic Saemidori Matcha",
     "variant": "20g",
-    "in_stock": false,
+    "in_stock": true,
     "price": null,
     "price_eur": null,
     "price_usd": "$38.00",
@@ -578,16 +588,6 @@
     "price_usd": "$105.00",
     "limit": null,
     "url": "https://kettl.co/products/fuujun-matcha"
-  },
-  "https://kettl.co/products/wakakusa-matcha#022975481950": {
-    "product": "Wakakusa Matcha",
-    "variant": "20g",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$42.00",
-    "limit": null,
-    "url": "https://kettl.co/products/wakakusa-matcha"
   },
   "https://kettl.co/products/kiwami-matcha#183954372093": {
     "product": "Kiwami Matcha",
