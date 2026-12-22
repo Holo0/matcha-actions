@@ -1,6 +1,23 @@
 {
-  "checked_at": "2026-12-22T19:48:17+00:00",
+  "checked_at": "2026-12-22T19:58:15+00:00",
   "products": [
+    {
+      "name": "Soukou Matcha",
+      "url": "https://kettl.co/products/soukou-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$26.00",
+          "sku": "183954238429",
+          "variation_id": "21580247203900",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
     {
       "name": "Uji Homare Matcha",
       "url": "https://kettl.co/products/uji-homare-matcha",
@@ -23,6 +40,33 @@
           "price_usd": "$600.00",
           "sku": "010444908428",
           "variation_id": "47860895973626",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Hinata Matcha",
+      "url": "https://kettl.co/products/hinata-matcha",
+      "variants": [
+        {
+          "label": "40g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$38.00",
+          "sku": "022974804057",
+          "variation_id": "47824146170106",
+          "limit": null
+        },
+        {
+          "label": "1kg",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$415.00",
+          "sku": "010446212837",
+          "variation_id": "47874772402426",
           "limit": null
         }
       ],
@@ -118,23 +162,6 @@
           "price_usd": "$38.00",
           "sku": "022973302387",
           "variation_id": "47446145073402",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Shirakawa Asahi Matcha",
-      "url": "https://kettl.co/products/shirakawa-asahi-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$65.00",
-          "sku": "011065034282",
-          "variation_id": "31892086489148",
           "limit": null
         }
       ],
@@ -738,23 +765,6 @@
       "note": ""
     },
     {
-      "name": "Soukou Matcha",
-      "url": "https://kettl.co/products/soukou-matcha",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": true,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$26.00",
-          "sku": "183954238429",
-          "variation_id": "21580247203900",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Kogetsu Matcha",
       "url": "https://kettl.co/products/kogetsu-matcha",
       "variants": [
@@ -874,33 +884,6 @@
       "note": ""
     },
     {
-      "name": "Hinata Matcha",
-      "url": "https://kettl.co/products/hinata-matcha",
-      "variants": [
-        {
-          "label": "40g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$38.00",
-          "sku": "022974804057",
-          "variation_id": "47824146170106",
-          "limit": null
-        },
-        {
-          "label": "1kg",
-          "in_stock": true,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$415.00",
-          "sku": "010446212837",
-          "variation_id": "47874772402426",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
       "name": "Shibushi Organic Tokujou Matcha",
       "url": "https://kettl.co/products/shibushi-organic-tokujou-matcha",
       "variants": [
@@ -980,6 +963,23 @@
           "price_usd": "$45.00",
           "sku": "010444478259",
           "variation_id": "47246714994938",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Shirakawa Asahi Matcha",
+      "url": "https://kettl.co/products/shirakawa-asahi-matcha",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$65.00",
+          "sku": "011065034282",
+          "variation_id": "31892086489148",
           "limit": null
         }
       ],
