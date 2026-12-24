@@ -1,6 +1,40 @@
 {
-  "checked_at": "2026-12-24T04:58:14+00:00",
+  "checked_at": "2026-12-24T05:08:14+00:00",
   "products": [
+    {
+      "name": "Sayaka-no-mukashi",
+      "url": "https://global.ippodo-tea.co.jp/products/matcha173512",
+      "variants": [
+        {
+          "label": "100g Bag",
+          "in_stock": true,
+          "price_jpy": "¥14,000",
+          "price_eur": null,
+          "price_usd": null,
+          "sku": "5017357",
+          "variation_id": "43049706684567",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Ikuyo-no-mukashi",
+      "url": "https://global.ippodo-tea.co.jp/products/matcha175512",
+      "variants": [
+        {
+          "label": "100g Bag",
+          "in_stock": true,
+          "price_jpy": "¥7,000",
+          "price_eur": null,
+          "price_usd": null,
+          "sku": "5017557",
+          "variation_id": "43049746202775",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
     {
       "name": "Matsu-no-kotobuki Special New Year's Matcha",
       "url": "https://global.ippodo-tea.co.jp/products/matcha5019231",
@@ -234,40 +268,6 @@
           "price_usd": null,
           "sku": "5064230",
           "variation_id": "40615360921751",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Ikuyo-no-mukashi",
-      "url": "https://global.ippodo-tea.co.jp/products/matcha175512",
-      "variants": [
-        {
-          "label": "100g Bag",
-          "in_stock": true,
-          "price_jpy": "¥7,000",
-          "price_eur": null,
-          "price_usd": null,
-          "sku": "5017557",
-          "variation_id": "43049746202775",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Sayaka-no-mukashi",
-      "url": "https://global.ippodo-tea.co.jp/products/matcha173512",
-      "variants": [
-        {
-          "label": "100g Bag",
-          "in_stock": true,
-          "price_jpy": "¥14,000",
-          "price_eur": null,
-          "price_usd": null,
-          "sku": "5017357",
-          "variation_id": "43049706684567",
           "limit": null
         }
       ],
