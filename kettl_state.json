@@ -209,16 +209,6 @@
     "limit": null,
     "url": "https://kettl.co/products/uji-hikari-matcha"
   },
-  "https://kettl.co/products/satsuma-matcha#010447290520": {
-    "product": "Satsuma Matcha",
-    "variant": "1kg",
-    "in_stock": false,
-    "price": null,
-    "price_eur": null,
-    "price_usd": "$425.00",
-    "limit": null,
-    "url": "https://kettl.co/products/satsuma-matcha"
-  },
   "https://kettl.co/products/tsubaki-matcha-2#022974266268": {
     "product": "Tsubaki Matcha",
     "variant": "40g",
@@ -618,5 +608,15 @@
     "price_usd": "$65.00",
     "limit": null,
     "url": "https://kettl.co/products/shirakawa-asahi-matcha"
+  },
+  "https://kettl.co/products/satsuma-matcha#010447290520": {
+    "product": "Satsuma Matcha",
+    "variant": "1kg",
+    "in_stock": false,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$425.00",
+    "limit": null,
+    "url": "https://kettl.co/products/satsuma-matcha"
   }
 }
