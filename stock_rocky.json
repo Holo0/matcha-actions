@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T17:58:13+00:00",
+  "checked_at": "2026-12-30T18:18:15+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -336,40 +336,6 @@
           "price_usd": "$108.00",
           "sku": "RM-MATCHA-MIYABI-100",
           "variation_id": "67893421670714",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Tsujiki Ceremonial Blend Matcha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-tsujiki-blend-matcha-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$36.00",
-          "sku": "RM-MATCHA-TSUJIKI-BLEND-20",
-          "variation_id": "49114926448954",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Tsujiki Ceremonial Blend Matcha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-tsujiki-ceremonial-blend-matcha-100g",
-      "variants": [
-        {
-          "label": "100g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$168.00",
-          "sku": "RM-MATCHA-TSUJIKI-BLEND-100",
-          "variation_id": "52079462547770",
           "limit": null
         }
       ],
