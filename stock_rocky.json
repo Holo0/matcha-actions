@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T15:28:14+00:00",
+  "checked_at": "2026-12-30T15:38:13+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -156,23 +156,6 @@
     },
     {
       "name": "Houjicha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": true,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$20.00",
-          "sku": "RM-MATCHA-HOUJICHA-20",
-          "variation_id": "47531164631354",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Houjicha",
       "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-100g",
       "variants": [
         {
@@ -296,12 +279,29 @@
       "variants": [
         {
           "label": "Unique",
-          "in_stock": true,
+          "in_stock": false,
           "price_jpy": null,
           "price_eur": null,
           "price_usd": "$58.00",
           "sku": "RM-MATCHA-BUNDLE-DISCOVERY",
           "variation_id": "53419244912954",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Houjicha",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$20.00",
+          "sku": "RM-MATCHA-HOUJICHA-20",
+          "variation_id": "47531164631354",
           "limit": null
         }
       ],
