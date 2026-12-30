@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T16:58:15+00:00",
+  "checked_at": "2026-12-30T17:18:13+00:00",
   "products": [
     {
       "name": "Yama Matcha Green Tea",
@@ -50,6 +50,23 @@
           "price_usd": "$55.00",
           "sku": "576",
           "variation_id": "47800132993336",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Okumidori Matcha Green Tea",
+      "url": "https://mizubatea.com/products/okumidori-matcha-green-tea",
+      "variants": [
+        {
+          "label": "30g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$28.00",
+          "sku": "106",
+          "variation_id": "39494863224910",
           "limit": null
         }
       ],

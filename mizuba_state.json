@@ -39,6 +39,16 @@
     "limit": null,
     "url": "https://mizubatea.com/products/shirakawa-matcha"
   },
+  "https://mizubatea.com/products/okumidori-matcha-green-tea#106": {
+    "product": "Okumidori Matcha Green Tea",
+    "variant": "30g",
+    "in_stock": true,
+    "price": null,
+    "price_eur": null,
+    "price_usd": "$28.00",
+    "limit": null,
+    "url": "https://mizubatea.com/products/okumidori-matcha-green-tea"
+  },
   "https://mizubatea.com/products/yame-signature-matcha#673": {
     "product": "Yame Signature Matcha",
     "variant": "100g",
