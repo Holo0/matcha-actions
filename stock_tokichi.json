@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T00:48:29+00:00",
+  "checked_at": "2026-12-30T00:58:12+00:00",
   "products": [
     {
       "name": "Matcha Starter",
@@ -64,6 +64,23 @@
           "price_usd": null,
           "sku": "m100-prm",
           "variation_id": "47148766363900",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Matcha Premium Hatsu-Mukashi “No.1”",
+      "url": "https://global.tokichi.jp/products/bessei-hatsumukashi-matcha-uji-yi",
+      "variants": [
+        {
+          "label": "20g Can",
+          "in_stock": true,
+          "price_jpy": "¥55,556",
+          "price_eur": null,
+          "price_usd": null,
+          "sku": "MC17",
+          "variation_id": "47270508593404",
           "limit": null
         }
       ],
@@ -319,23 +336,6 @@
           "price_usd": null,
           "sku": "MC12",
           "variation_id": "44231891714300",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Matcha Premium Hatsu-Mukashi “No.1”",
-      "url": "https://global.tokichi.jp/products/bessei-hatsumukashi-matcha-uji-yi",
-      "variants": [
-        {
-          "label": "20g Can",
-          "in_stock": true,
-          "price_jpy": "¥55,556",
-          "price_eur": null,
-          "price_usd": null,
-          "sku": "MC17",
-          "variation_id": "47270508593404",
           "limit": null
         }
       ],
