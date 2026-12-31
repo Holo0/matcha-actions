@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T15:58:14+00:00",
+  "checked_at": "2026-12-31T20:58:15+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -87,6 +87,23 @@
       "note": ""
     },
     {
+      "name": "Miyabi Ceremonial Blend",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$28.00",
+          "sku": "RM-MATCHA-MIYABI-20",
+          "variation_id": "67715200942394",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
       "name": "Horii Shichimeien Ceremonial Blend",
       "url": "https://rockysmatcha.com/products/rockys-matcha-horii-shichimeien-ceremonial-blend-20g",
       "variants": [
@@ -132,6 +149,23 @@
           "price_usd": "$28.00",
           "sku": "RM-MATCHA-OKUMIDORI-20G",
           "variation_id": "48571566358842",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Single Cultivar Horii Shichimeien Narino Matcha",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-single-cultivar-narino-matcha-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": true,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$88.00",
+          "sku": "RM-MATCHA-NARINO-20G",
+          "variation_id": "50469817450810",
           "limit": null
         }
       ],
@@ -309,23 +343,6 @@
     },
     {
       "name": "Miyabi Ceremonial Blend",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$28.00",
-          "sku": "RM-MATCHA-MIYABI-20",
-          "variation_id": "67715200942394",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Miyabi Ceremonial Blend",
       "url": "https://rockysmatcha.com/products/rockys-matcha-miyabi-ceremonial-blend-100g",
       "variants": [
         {
@@ -336,23 +353,6 @@
           "price_usd": "$108.00",
           "sku": "RM-MATCHA-MIYABI-100",
           "variation_id": "67893421670714",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Single Cultivar Horii Shichimeien Narino Matcha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-single-cultivar-narino-matcha-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$88.00",
-          "sku": "RM-MATCHA-NARINO-20G",
-          "variation_id": "50469817450810",
           "limit": null
         }
       ],
