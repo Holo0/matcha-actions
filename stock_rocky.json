@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T16:08:09+00:00",
+  "checked_at": "2027-01-02T16:28:09+00:00",
   "products": [
     {
       "name": "for Saie Ceremonial Blend Matcha",
@@ -47,23 +47,6 @@
           "price_usd": "$36.00",
           "sku": "RM-MATCHA-CEREMONIAL-20",
           "variation_id": "46722330493242",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Osada Ceremonial Blend Matcha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-osada-ceremonial-blend-matcha-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$20.00",
-          "sku": "RM-MATCHA-OSADA-CEREMONIAL-20G",
-          "variation_id": "52103797604666",
           "limit": null
         }
       ],
@@ -291,6 +274,40 @@
       "note": ""
     },
     {
+      "name": "Houjicha",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$20.00",
+          "sku": "RM-MATCHA-HOUJICHA-20",
+          "variation_id": "47531164631354",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
+      "name": "Osada Ceremonial Blend Matcha",
+      "url": "https://rockysmatcha.com/products/rockys-matcha-osada-ceremonial-blend-matcha-20g",
+      "variants": [
+        {
+          "label": "20g",
+          "in_stock": false,
+          "price_jpy": null,
+          "price_eur": null,
+          "price_usd": "$20.00",
+          "sku": "RM-MATCHA-OSADA-CEREMONIAL-20G",
+          "variation_id": "52103797604666",
+          "limit": null
+        }
+      ],
+      "note": ""
+    },
+    {
       "name": "Ceremonial Blend Bundle",
       "url": "https://rockysmatcha.com/products/rockys-matcha-ceremonial-blend-bundle-set",
       "variants": [
@@ -319,23 +336,6 @@
           "price_usd": "$58.00",
           "sku": "RM-MATCHA-BUNDLE-DISCOVERY",
           "variation_id": "53419244912954",
-          "limit": null
-        }
-      ],
-      "note": ""
-    },
-    {
-      "name": "Houjicha",
-      "url": "https://rockysmatcha.com/products/rockys-matcha-houjicha-20g",
-      "variants": [
-        {
-          "label": "20g",
-          "in_stock": false,
-          "price_jpy": null,
-          "price_eur": null,
-          "price_usd": "$20.00",
-          "sku": "RM-MATCHA-HOUJICHA-20",
-          "variation_id": "47531164631354",
           "limit": null
         }
       ],
